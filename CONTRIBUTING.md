@@ -1,0 +1,3 @@
+# Rules of Contribution
+
+Any person who is part of the ButterDogCo GitHub organization may suggest changes to the Privacy Policy by modifying the `policy.md` file as a pull request. Only the CEO of ButterDogCo, however, is allowed to publish changes or update CHANGELOG.md. Any persons who publishes changes while unauthorized to do so risk being removed from the GitHub organization.
