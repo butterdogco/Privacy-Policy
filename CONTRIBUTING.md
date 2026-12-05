@@ -1,3 +1,13 @@
 # Rules of Contribution
 
-Any person who is part of the ButterDogCo GitHub organization may suggest changes to the Privacy Policy by modifying the `policy.md` file as a pull request. Only the CEO of ButterDogCo, however, is allowed to publish changes or update `CHANGELOG.md`. Any persons who publish changes while unauthorized to do so risk being removed from the GitHub organization.
+We, at ButterDogCo, do our best to respect our user's privacy. Hence, our privacy policy is open-source. Everyone can submit feedback, as detailed in [Feedback](##Feedback). However, not everyone can directly contribute; see [Changes](##Changes) for details.
+
+## Feedback
+
+Any individual may create an issue in this repository to submit feedback.
+
+## Changes
+
+Only members of the ButterDogCo GitHub organization may request changes by submitting a pull request.
+
+All pull requests must be reviewed and approved by the CEO.
